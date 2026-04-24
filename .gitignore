@@ -1,0 +1,113 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Test and coverage artifacts
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Python package build files
+*.manifest
+*.spec
+
+# Machine learning / deep learning outputs
+*.h5
+*.hdf5
+*.pb
+*.pbtxt
+*.ckpt
+*.index
+*.data-00000-of-*
+*.data-00001-of-*
+*.meta
+*.keras
+model/
+models/
+checkpoints/
+logs/
+tensorboard/
+
+# Project output and generated media
+output/
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.flv
+*.webm
+
+# Large generated images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Optional: ignore dataset directories if not tracked
+# Cyclone_Wildfire_Flood_Earthquake_Database/
+
+# Keep Git clean of remove-once files
+sample.py

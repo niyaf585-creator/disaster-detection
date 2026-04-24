@@ -1,0 +1,1 @@
+python predict.py --input videos/terrific_natural_disasters_compilation.mp4 --output output/natural_disasters_output.avi
